@@ -1,0 +1,11 @@
+Django
+djangorestframework
+psycopg2-binary
+celery
+redis
+pdfminer.six
+chromadb
+sentence-transformers
+requests
+tenacity
+python-dotenv
